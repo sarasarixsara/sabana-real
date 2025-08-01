@@ -1,26 +1,111 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FFF9F0;
+  --button: #A7D8A5;
+  --lightButton: #E1EBE0;
+  --dark: #203F28;
+  --light: #4D8159;
+  --border: #AFAFAF;
+  --font-sans: "Montserrat", sans-serif;
+  --font-fancy: "Playfair", serif;
+
 }
 
 @theme inline {
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-button: var(--button);
+  --color-lightButton: var(--lightButton);
+  --color-colorDark: var(--dark);
+  --color-colorLight: var(--light);
+  --color-border: var(--border);
+  --font-primary: var(--font-sans);
+  --font-secondary: var(--font-fancy);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #FFF9F0;
+    --lightButton: #E1EBE0;
+    --button: #A7D8A5;
+    --dark: #213F28;
+    --light: #4D8159;
+    --border: #AFAFAF;
+    --font-sans: "Montserrat", sans-serif;
+    --font-fancy: "Playfair", serif;
   }
 }
 
+html,
 body {
+  width: 100vw;
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  font-family: "Montserrat", sans-serif;
+  scroll-behavior: smooth;
+  /* Oculta la barra de scroll en todo el proyecto */
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE y Edge */
 }
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Opera */
+}
+
+/* styles.css */
+.scrollbar-hidden {
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* Internet Explorer 10+ */
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Opera */
+}
+
+.bordered-button {
+  border-bottom: #735C4A 1px solid;
+
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease;
+}
+
+.element {
+  position: relative;
+}
+
+.element::after {
+  content: '';
+  position: absolute;
+  top: 32.06%;
+  left: 50%;
+  width: 0;
+  height: 67.94%;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.4) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+  * {
+    font-family: inherit;
+  }

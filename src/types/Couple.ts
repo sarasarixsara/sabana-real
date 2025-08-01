@@ -1,0 +1,15 @@
+export interface Couple {
+  date: Date | string,
+  ceremony_time: string,
+  ceremony_location: string,
+  ceremony_url: string,
+  reception_time: string,
+  reception_location: string,
+  reception_url: string,
+  photo1_url: string,
+  photo2_url: string,
+  photo3_url: string,
+  photo4_url: string,
+  photo5_url: string,
+  video_url: string,
+}

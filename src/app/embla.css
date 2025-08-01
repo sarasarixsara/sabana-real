@@ -1,0 +1,127 @@
+.embla {
+    max-width:100%;
+    overflow: hidden;
+    
+    --slide-height: 22rem;
+    --slide-spacing: 1rem;
+    --slide-size: 100%;
+    --slide-spacing-sm: 1rem;
+    --slide-size-sm: 50%;
+    --slide-spacing-lg: 0rem;
+    --slide-size-lg: calc(100% / 3);
+}
+
+.embla__viewport {
+    overflow-x: hidden; /* Elimina el scroll horizontal */
+    overflow-y: visible;
+    width: 100%;
+}
+
+.embla__container {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem; /* Espaciado entre las cards */
+    /* Elimina el margin-left negativo */
+    backface-visibility: hidden;
+    touch-action: pan-y pinch-zoom;
+}
+/* 
+@media (min-width: 750px) {
+    .embla__container {
+        margin-left: calc(var(--slide-spacing-sm) * -1);
+    }
+}
+
+@media (min-width: 1200px) {
+    .embla__container {
+        margin-left: calc(var(--slide-spacing-lg) * -1);
+    }
+} */
+
+.embla__slide {
+    min-width: 0;
+    flex: 0 0 240px;
+    height: 420px;
+    display: flex;
+    align-items: stretch;
+}
+
+@media (min-width: 750px) {
+    .embla__slide {
+        flex: 0 0 300px;
+        height: 420px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .embla__slide {
+        flex: 0 0 300px;
+        height: 420px;
+    }
+}
+
+/* Clases duplicadas para testimonios */
+.embla-testimonio {
+    max-width:100%;
+    overflow: hidden;
+    
+    --slide-height: 22rem;
+    --slide-spacing: 1rem;
+    --slide-size: 100%;
+    --slide-spacing-sm: 1rem;
+    --slide-size-sm: 50%;
+    --slide-spacing-lg: 0rem;
+    --slide-size-lg: calc(100% / 3);
+}
+
+.embla__viewport-testimonio {
+    overflow-x: hidden;
+    overflow-y: visible;
+    width: 100%;
+}
+
+.embla__container-testimonio {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    backface-visibility: hidden;
+    touch-action: pan-y pinch-zoom;
+}
+
+/* @media (min-width: 750px) {
+    .embla__container-testimonio {
+        
+        margin-left: calc(var(--slide-spacing-sm) * -1);
+    }
+} */
+
+/* @media (min-width: 1200px) {
+    .embla__container-testimonio {
+         
+        margin-left: calc(var(--slide-spacing-lg) * -1);
+    } 
+ } */
+
+.embla__slide-testimonio {
+    min-width: 0;
+    flex: 0 0 215px;
+    height: 150px;
+    display: flex;
+    align-items: stretch;
+}
+
+@media (min-width: 750px) {
+    .embla__slide-testimonio {
+        flex: 0 0 250px;
+        height: 150px;
+        
+    }
+}
+
+@media (min-width: 1200px) {
+    .embla__slide-testimonio {
+        flex: 0 0 320px;
+        height: 150px;
+    }
+}
+
